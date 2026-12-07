@@ -1,0 +1,46 @@
+# Open Source Contributions
+
+Pull requests I have submitted to open-source projects maintained by major technology companies and foundations. Each one links to the original issue, the PR and its commits, and to a write-up covering the root cause, the fix and how it was tested.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![GenAI](https://img.shields.io/badge/GenAI%20%26%20Agents-6E40C9?style=flat)
+
+## Summary
+
+| Submitted | Under review | Merged | Closed |
+|:---------:|:------------:|:------:|:------:|
+| 0 | 0 | 0 | 0 |
+
+Counts and statuses are updated from GitHub whenever a PR changes state. A PR is listed as merged only once it has actually been merged upstream.
+
+## Contributions
+
+| Date | Company | Repository | Contribution | Domain | Tech | PR | Status |
+|------|---------|------------|--------------|--------|------|----|--------|
+| | | | *First contributions in progress* | | | | |
+
+Detailed write-ups live in [`contributions/`](contributions/), one file per PR.
+
+## Where I contribute
+
+I only open PRs in projects whose contribution guidelines welcome outside pull requests for the kind of change. Current shortlist:
+
+| Repository | Company | Focus |
+|------------|---------|-------|
+| [aws-powertools/powertools-lambda-python](https://github.com/aws-powertools/powertools-lambda-python) | Amazon (AWS) | Serverless, observability, Python |
+| [run-llama/llama_index](https://github.com/run-llama/llama_index) | LlamaIndex | RAG, LLM integrations |
+| [google/adk-python](https://github.com/google/adk-python) | Google | AI agents |
+| [microsoft/autogen](https://github.com/microsoft/autogen) | Microsoft | Multi-agent systems |
+
+## Repository layout
+
+```
+README.md                 this overview
+contributions/
+  TEMPLATE.md             structure every write-up follows
+  YYYY-MM-DD-<repo>-<issue>.md
+```
