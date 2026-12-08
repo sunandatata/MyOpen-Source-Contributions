@@ -21,7 +21,7 @@ Counts and statuses are updated from GitHub whenever a PR changes state. A PR is
 
 | Date | Company | Repository | Contribution | Domain | Tech | PR | Status |
 |------|---------|------------|--------------|--------|------|----|--------|
-| | | | *First contributions in progress* | | | | |
+| 2026-12-08 | Google | [google/adk-python](https://github.com/google/adk-python) | [Reload agents in `adk web` when an editor saves by renaming](contributions/2026-12-08-adk-python-web-reload-atomic-save.md) | AI/ML | Python, watchdog | Not opened yet | Awaiting approval |
 
 Detailed write-ups live in [`contributions/`](contributions/), one file per PR.
 
