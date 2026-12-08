@@ -34,7 +34,10 @@ I only open PRs in projects whose contribution guidelines welcome outside pull r
 | [aws-powertools/powertools-lambda-python](https://github.com/aws-powertools/powertools-lambda-python) | Amazon (AWS) | Serverless, observability, Python |
 | [run-llama/llama_index](https://github.com/run-llama/llama_index) | LlamaIndex | RAG, LLM integrations |
 | [google/adk-python](https://github.com/google/adk-python) | Google | AI agents |
-| [microsoft/autogen](https://github.com/microsoft/autogen) | Microsoft | Multi-agent systems |
+| [apache/iceberg-python](https://github.com/apache/iceberg-python) | Apache | Table formats, data engineering |
+| [apache/datafusion-python](https://github.com/apache/datafusion-python) | Apache | Query engines, data engineering |
+| [mlflow/mlflow](https://github.com/mlflow/mlflow) | Databricks | MLOps, LLM tracing and gateway |
+| [microsoft/graphrag](https://github.com/microsoft/graphrag) | Microsoft | Graph-based RAG |
 
 ## Repository layout
 
