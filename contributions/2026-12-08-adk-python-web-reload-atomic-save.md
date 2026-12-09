@@ -5,8 +5,8 @@
 | **Company** | Google |
 | **Repository** | [google/adk-python](https://github.com/google/adk-python) |
 | **Issue** | No issue filed; the bug is described in the PR body, as the project's CONTRIBUTING allows |
-| **Pull request** | Not opened yet (awaiting approval; branch not yet pushed) |
-| **Commits** | `2d2f664` fix(cli): reload agents in adk web when an editor saves by renaming |
+| **Pull request** | Not opened yet (awaiting approval). Branch: [`fix/web-reload-on-atomic-save`](https://github.com/sunandatata/adk-python/tree/fix/web-reload-on-atomic-save) |
+| **Commits** | [`24e6f41`](https://github.com/sunandatata/adk-python/commit/24e6f41) fix(cli): reload agents in adk web when an editor saves by renaming<br>[`4a5de77`](https://github.com/sunandatata/adk-python/commit/4a5de77) test(cli): cover atomic saves, deletes and renames in adk web reload |
 | **Status** | Awaiting approval |
 | **Domain** | AI/ML · Backend |
 | **Technologies** | Python, watchdog (file-system events), FastAPI dev server, pytest |
@@ -15,7 +15,7 @@
 
 `adk web --reload_agents` and `adk api_server --reload_agents` are supposed to pick up edits to an agent's code without a restart. With editors that save atomically, such as JetBrains IDEs with "safe write" on, the server kept running the old agent until it was restarted. Deleting a module the agent imports, or renaming it away, was also ignored.
 
-Reproduced on `main` (5745c06) with a real watchdog `Observer` (watchdog 7.1.1, Linux): after `os.replace(tmp, "agents/my_agent/agent.py")`, nothing was evicted from the loader cache, both when the temp file was inside the agents folder and when it was outside it.
+Reproduced on `main` (5745c06, and again on 17717fe) with a real watchdog `Observer` (watchdog 7.1.1, Linux): after `os.replace(tmp, "agents/my_agent/agent.py")`, nothing was evicted from the loader cache, both when the temp file was inside the agents folder and when it was outside it.
 
 ## Root cause
 
@@ -43,6 +43,7 @@ Alternatives considered: overriding `on_any_event` like `_AgentReloadHandler` do
   - a file created in the tree
   - a file deleted from the tree
   - a directory move (ignored)
+- All results below were re-run on 2026-12-08 against upstream `main` 17717fe.
 - The 6 new behavior tests fail on unpatched `main` and pass with the fix. The handler file has 31 tests in total, all passing.
 - `pytest tests/unittests/cli`: 1622 passed, 6 skipped, 1 xfailed.
 - E2E: a real watchdog `Observer` on a temporary agents folder, then `os.replace` over `agent.py`. On `main` both scenarios fail with nothing evicted. With the fix, both evict `my_agent` and queue its runner for cleanup.
