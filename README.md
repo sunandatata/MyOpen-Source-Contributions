@@ -1,6 +1,6 @@
 # Open Source Contributions
 
-Pull requests I have submitted to open-source projects maintained by major technology companies and foundations. Each one links to the original issue, the PR and its commits, and to a write-up covering the root cause, the fix and how it was tested.
+Pull requests I have submitted to open-source projects maintained by major technology companies. Each one links to the original issue, the PR and its commits, and to a write-up covering the root cause, the fix and how it was tested.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
@@ -21,23 +21,22 @@ Counts and statuses are updated from GitHub whenever a PR changes state. A PR is
 
 | Date | Company | Repository | Contribution | Domain | Tech | PR | Status |
 |------|---------|------------|--------------|--------|------|----|--------|
+| 2026-12-09 | Google | [google/adk-python](https://github.com/google/adk-python) | [Send OpenAPI tool request bodies when the media type has parameters](contributions/2026-12-09-adk-python-openapi-body-media-type.md) | AI/ML | Python, httpx, OpenAPI | Not opened yet ([branch ready](https://github.com/sunandatata/adk-python/tree/fix/openapi-body-media-type-params)) | Awaiting approval |
 | 2026-12-08 | Google | [google/adk-python](https://github.com/google/adk-python) | [Reload agents in `adk web` when an editor saves by renaming](contributions/2026-12-08-adk-python-web-reload-atomic-save.md) | AI/ML | Python, watchdog | Not opened yet ([branch ready](https://github.com/sunandatata/adk-python/tree/fix/web-reload-on-atomic-save)) | Awaiting approval |
 
 Detailed write-ups live in [`contributions/`](contributions/), one file per PR.
 
 ## Where I contribute
 
-I only open PRs in projects whose contribution guidelines welcome outside pull requests for the kind of change. Current shortlist:
+I only open PRs in projects under a major technology company's official GitHub organization, and only where the contribution guidelines welcome outside pull requests for that kind of change. Current shortlist:
 
 | Repository | Company | Focus |
 |------------|---------|-------|
-| [aws-powertools/powertools-lambda-python](https://github.com/aws-powertools/powertools-lambda-python) | Amazon (AWS) | Serverless, observability, Python |
-| [run-llama/llama_index](https://github.com/run-llama/llama_index) | LlamaIndex | RAG, LLM integrations |
 | [google/adk-python](https://github.com/google/adk-python) | Google | AI agents |
-| [apache/iceberg-python](https://github.com/apache/iceberg-python) | Apache | Table formats, data engineering |
-| [apache/datafusion-python](https://github.com/apache/datafusion-python) | Apache | Query engines, data engineering |
-| [mlflow/mlflow](https://github.com/mlflow/mlflow) | Databricks | MLOps, LLM tracing and gateway |
+| [aws-powertools/powertools-lambda-python](https://github.com/aws-powertools/powertools-lambda-python) | Amazon (AWS) | Serverless, observability, Python |
+| [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | Microsoft | AI agents, LLM orchestration |
 | [microsoft/graphrag](https://github.com/microsoft/graphrag) | Microsoft | Graph-based RAG |
+| [mlflow/mlflow](https://github.com/mlflow/mlflow) | Databricks | MLOps, LLM tracing and gateway |
 
 ## Repository layout
 
