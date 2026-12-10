@@ -25,24 +25,3 @@ Counts and statuses are updated from GitHub whenever a PR changes state. A PR is
 | 2026-12-08 | Google | [google/adk-python](https://github.com/google/adk-python) | [Reload agents in `adk web` when an editor saves by renaming](contributions/2026-12-08-adk-python-web-reload-atomic-save.md) | AI/ML | Python, watchdog | Not opened yet ([branch ready](https://github.com/sunandatata/adk-python/tree/fix/web-reload-on-atomic-save)) | Awaiting approval |
 
 Detailed write-ups live in [`contributions/`](contributions/), one file per PR.
-
-## Where I contribute
-
-I only open PRs in projects under a major technology company's official GitHub organization, and only where the contribution guidelines welcome outside pull requests for that kind of change. Current shortlist:
-
-| Repository | Company | Focus |
-|------------|---------|-------|
-| [google/adk-python](https://github.com/google/adk-python) | Google | AI agents |
-| [aws-powertools/powertools-lambda-python](https://github.com/aws-powertools/powertools-lambda-python) | Amazon (AWS) | Serverless, observability, Python |
-| [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | Microsoft | AI agents, LLM orchestration |
-| [microsoft/graphrag](https://github.com/microsoft/graphrag) | Microsoft | Graph-based RAG |
-| [mlflow/mlflow](https://github.com/mlflow/mlflow) | Databricks | MLOps, LLM tracing and gateway |
-
-## Repository layout
-
-```
-README.md                 this overview
-contributions/
-  TEMPLATE.md             structure every write-up follows
-  YYYY-MM-DD-<repo>-<issue>.md
-```
