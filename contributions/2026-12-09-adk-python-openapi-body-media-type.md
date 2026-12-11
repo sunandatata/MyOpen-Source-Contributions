@@ -5,9 +5,9 @@
 | **Company** | Google |
 | **Repository** | [google/adk-python](https://github.com/google/adk-python) |
 | **Issue** | No issue filed. The bug is described in the PR body, which the project's CONTRIBUTING allows |
-| **Pull request** | Not opened yet (awaiting approval). Branch: [`fix/openapi-body-media-type-params`](https://github.com/sunandatata/adk-python/tree/fix/openapi-body-media-type-params) |
+| **Pull request** | Not opened (not needed after the upstream fix). Branch: [`fix/openapi-body-media-type-params`](https://github.com/sunandatata/adk-python/tree/fix/openapi-body-media-type-params) |
 | **Commits** | [`268182ab`](https://github.com/sunandatata/adk-python/commit/268182ab) fix(tools): send RestApiTool request bodies when the media type has parameters |
-| **Status** | Awaiting approval |
+| **Status** | Closed: not needed, fixed upstream by a maintainer in [44eda10](https://github.com/google/adk-python/commit/44eda109c267e6b44e4189c0e29d7a7f79479da7) |
 | **Domain** | AI/ML · Backend |
 | **Technologies** | Python, httpx, OpenAPI 3, HTTP media types (RFC 9110), pytest |
 
@@ -62,7 +62,7 @@ Agents that call REST APIs through `OpenAPIToolset` now send the body for specs 
 
 ## Review notes
 
-None yet.
+2026-12-11: before this PR was opened, a Google maintainer fixed the same bug upstream in commit [44eda10](https://github.com/google/adk-python/commit/44eda109c267e6b44e4189c0e29d7a7f79479da7) ("normalize OpenAPI request body media types before encoding"). It uses the same approach (lowercase the media type and drop its parameters before choosing the body encoding) and also encodes text bodies with the declared charset. This branch now conflicts with main, so no PR will be opened. Lesson: in a busy repo, open a prepared fix soon.
 
 ## Interview notes
 
