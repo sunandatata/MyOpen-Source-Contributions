@@ -5,9 +5,9 @@
 | **Company** | Google |
 | **Repository** | [google/adk-python](https://github.com/google/adk-python) |
 | **Issue** | No issue filed; the bug is described in the PR body (follow-up to [#7599](https://github.com/google/adk-python/pull/7599) and [#7706](https://github.com/google/adk-python/issues/7706)) |
-| **Pull request** | Not opened yet. Branch: [fix/in-memory-artifact-no-session-encoding](https://github.com/sunandatata/adk-python/tree/fix/in-memory-artifact-no-session-encoding) |
+| **Pull request** | Not opened: fixed upstream first in [5630c88](https://github.com/google/adk-python/commit/5630c88af0f89afde9af63ccae1d4ed746b22751). Old branch: [fix/in-memory-artifact-no-session-encoding](https://github.com/sunandatata/adk-python/tree/fix/in-memory-artifact-no-session-encoding) |
 | **Commits** | [9ffd2e2](https://github.com/sunandatata/adk-python/commit/9ffd2e260686cf9613c2ba0485ab51be3c169450) fix(artifacts): encode the scope of session-less in-memory artifact keys |
-| **Status** | Awaiting approval (not submitted) |
+| **Status** | Closed (not needed: fixed upstream on 2026-12-14) |
 | **Domain** | Backend |
 | **Technologies** | Python, asyncio, pytest |
 
@@ -72,7 +72,7 @@ For apps that use `InMemoryArtifactService` (tests, local development, some samp
 
 ## Review notes
 
-None yet.
+2026-12-14: before the PR was opened, a Google maintainer (George Weale) fixed the same bug upstream in commit [5630c88](https://github.com/google/adk-python/commit/5630c88af0f89afde9af63ccae1d4ed746b22751) ("encode app and user ids in sessionless in-memory keys"). It uses the same approach (reuse the escaped scope and add the `user:` prefix) and adds 136 lines of tests. This branch now conflicts with `main`, so no PR is needed. Lesson: in busy repos, open the PR soon after preparing it.
 
 ## Interview explainer
 
