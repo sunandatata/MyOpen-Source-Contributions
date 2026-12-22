@@ -7,7 +7,7 @@
 | **Issue** | No issue filed; found while reading the metric aggregation code. The bug is described in the PR body |
 | **Pull request** | Not opened yet. Branch: [fix/evaluation-aggregate-every-details-column](https://github.com/sunandatata/azure-sdk-for-python/tree/fix/evaluation-aggregate-every-details-column) |
 | **Commits** | 62124af [evaluation] Report detail defect rates for every evaluator that returns details; 7730c04 [evaluation] Test detail defect rates of several evaluators in one run; 83dc273 [evaluation] Add CHANGELOG entry (web-editor commits, same tree as the tested local commit 4287036) |
-| **Status** | Awaiting approval (not submitted) |
+| **Status** | Closed (not needed: another contributor opened the same fix as #50486 on 2026-12-20) |
 | **Domain** | AI/ML |
 | **Technologies** | Python, pandas, Azure AI Evaluation SDK (safety evaluators, `evaluate()`), pytest |
 
@@ -51,7 +51,7 @@ Every evaluator that returns details now gets its breakdown in the summary metri
 
 ## Review notes
 
-None yet.
+2026-12-22: before our PR was opened, another contributor (zuraiz-anjum) opened [Azure/azure-sdk-for-python#50486](https://github.com/Azure/azure-sdk-for-python/pull/50486) on 2026-12-20 with the same fix (`details_cols.append(col)`, a CHANGELOG line and a regression test). Opening a second PR for the same bug would duplicate it, so this branch is not needed. Lesson again: in busy repos, open the PR soon after preparing it.
 
 ## Interview explainer
 
