@@ -13,7 +13,7 @@ Pull requests I have submitted to open-source projects maintained by major techn
 
 | Submitted | Under review | Merged | Closed |
 |:---------:|:------------:|:------:|:------:|
-| 1 | 0 | 0 | 0 |
+| 2 | 0 | 0 | 0 |
 
 Counts and statuses are updated from GitHub whenever a PR changes state. A PR is listed as merged only once it has actually been merged upstream.
 
@@ -21,7 +21,7 @@ Counts and statuses are updated from GitHub whenever a PR changes state. A PR is
 
 | Date | Company | Repository | Contribution | Domain | Tech | PR | Status |
 |------|---------|------------|--------------|--------|------|----|--------|
-| 2026-12-22 | Amazon (AWS) | [boto/botocore](https://github.com/boto/botocore) | [Prune empty event handler entries when handlers are unregistered (#3915)](contributions/2026-12-22-botocore-hooks-prune-empty-trie-nodes.md) | Cloud | Python, botocore event system | Not opened yet ([branch ready](https://github.com/sunandatata/botocore/tree/fix/hooks-prune-empty-trie-nodes)) | Awaiting approval |
+| 2026-12-22 | Amazon (AWS) | [boto/botocore](https://github.com/boto/botocore) | [Prune empty event handler entries when handlers are unregistered (#3915)](contributions/2026-12-22-botocore-hooks-prune-empty-trie-nodes.md) | Cloud | Python, botocore event system | [#3929](https://github.com/boto/botocore/pull/3929) | Submitted |
 | 2026-12-18 | Amazon (AWS) | [awslabs/mcp](https://github.com/awslabs/mcp) | [Create the Route 53 alias for configure_domain correctly in the AWS Serverless MCP server](contributions/2026-12-18-mcp-serverless-configure-domain-route53-alias.md) | Cloud | Python, boto3, Route 53, CloudFront, MCP | [#5345](https://github.com/awslabs/mcp/pull/5345) | Submitted |
 | 2026-12-17 | Microsoft | [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | [Report detail defect rates for every evaluator in Azure AI Evaluation](contributions/2026-12-17-azure-ai-evaluation-details-defect-rates.md) | AI/ML | Python, pandas, Azure AI Evaluation | Not opened: another contributor opened the same fix as [#50486](https://github.com/Azure/azure-sdk-for-python/pull/50486) first | Not needed |
 | 2026-12-16 | Amazon (AWS) | [strands-agents/evals](https://github.com/strands-agents/evals) | [Match the CloudWatch session ID exactly when loading traces for evaluation](contributions/2026-12-16-strands-evals-cloudwatch-exact-session-filter.md) | AI/ML | Python, boto3, CloudWatch Logs Insights | Not opened yet ([branch ready](https://github.com/sunandatata/evals/tree/fix/cloudwatch-exact-session-filter)) | Awaiting approval |
