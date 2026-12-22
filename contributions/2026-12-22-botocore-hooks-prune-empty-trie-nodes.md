@@ -5,9 +5,9 @@
 | **Company** | Amazon (AWS) |
 | **Repository** | [boto/botocore](https://github.com/boto/botocore) |
 | **Issue** | [#3915](https://github.com/boto/botocore/issues/3915) |
-| **Pull request** | Not opened yet ([branch ready](https://github.com/sunandatata/botocore/tree/fix/hooks-prune-empty-trie-nodes)) |
+| **Pull request** | [#3929](https://github.com/boto/botocore/pull/3929) (branch [fix/hooks-prune-empty-trie-nodes](https://github.com/sunandatata/botocore/tree/fix/hooks-prune-empty-trie-nodes)) |
 | **Commits** | 69d535b Prune empty event handler trie nodes on unregister; 579a3fa Test that unregister prunes empty handler trie nodes; 0c4fba2 Add changelog entry for pruning empty handler trie nodes |
-| **Status** | Awaiting approval |
+| **Status** | Submitted |
 | **Domain** | Cloud |
 | **Technologies** | Python, botocore event system (HierarchicalEmitter, prefix trie), pytest, tracemalloc |
 
@@ -46,7 +46,7 @@ Alternatives considered: resetting an empty `NodeList` to `None` (would also wor
 - `pre-commit run` on the changed files: ruff check, ruff format, end-of-file and whitespace hooks pass.
 - Issue's reproduction script: before the fix 100,000 nodes and 59.0 MB kept, and `AttributeError` on the prefix unregister; after the fix 0 nodes, 0.0 MB, and the prefix unregister is a no-op.
 - Note: 4 S3 addressing-style tests in `tests/unit/test_client.py` fail on both `develop` and the branch when a local `~/.aws/config` sets S3 options; they pass with `AWS_CONFIG_FILE` pointed at an empty file.
-- CI status: not run yet (PR not opened).
+- CI status: pending (PR opened 2026-12-22).
 
 ## Impact
 
